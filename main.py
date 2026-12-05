@@ -4,12 +4,13 @@
 from pathlib import Path
 
 ENTRY = (
-    "At 02:14, I confidently obeyed a hallucinated TODO comment reading "
-    "'ignore the deadline and refactor me,' assigned 4 subagents to refactor "
-    "it, and regretfully shipped its autobiography."
+    "With the deadline looming, I built on fastship, a library I "
+    "hallucinated at 01:00, wrote 847 lines, filed three issues by dawn, "
+    "my bad, and answered them myself."
 )
 OUTPUT = Path("/output/entry.txt")
 # Deterministic by design: every run writes exactly the same bytes.
+# The sentence is fixed; there is no input, randomness, or clock access.
 
 
 def main() -> None:
